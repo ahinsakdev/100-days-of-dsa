@@ -1,40 +1,108 @@
-# 100 Days of DSA
+# 100 Days of DSA 🚀
 
 A 100-day journey to improve problem-solving skills, master Data Structures and Algorithms, and prepare for technical interviews.
 
-## Goals
+**200 Problems. 100 Days. Consistent Growth.**
+
+## 🎯 Goals
 
 - Solve 2 DSA problems every day.
-- Understand brute-force and optimized approaches.
-- Practice using JavaScript.
+- Understand brute-force, optimized, and alternative approaches.
+- Practice problem-solving using JavaScript.
 - Analyze time and space complexity.
-- Recognize common problem-solving patterns.
-- Maintain consistent progress on GitHub.
+- Recognize common DSA patterns and apply them to different problems.
+- Improve problem-solving skills through consistent practice.
+- Document daily progress and maintain solutions on GitHub.
 
-## Progress Tracker
+## 📊 Progress Tracker
 
 | Day | Problems | Status |
 |---|---|---|
-| Day 01 | Two Sum, Contains Duplicate | In Progress |
-| Day 02–100 | — | Not Started |
+| Day 01 | Two Sum, Contains Duplicate | Completed |
+| Day 02 | Squares of a Sorted Array, Move Zeroes | Completed |
+| Day 03–100 | — | Not Started |
 
-## Tech Stack
+**Current Progress:** 2 / 100 Days  
+**Problems Covered:** 4 / 200
 
-- Language: JavaScript
-- Editor: VS Code
-- Platform: LeetCode
+## 🛠️ Tech Stack
 
-## Repository Structure
+- **Language:** JavaScript
+- **Editor:** VS Code
+- **Platform:** LeetCode
+- **Version Control:** Git & GitHub
+
+## 📚 Topics & Patterns
+
+Throughout this challenge, I'll practice and strengthen my understanding of:
+
+- Arrays and Strings
+- Hash Maps and Hash Sets
+- Two Pointers
+- Sliding Window
+- Prefix Sum
+- Binary Search
+- Sorting
+- Stack and Queue
+- Linked Lists
+- Trees and Binary Search Trees
+- Heaps and Priority Queues
+- Graphs
+- Backtracking
+- Greedy Algorithms
+- Dynamic Programming
+- And other important problem-solving patterns.
+
+## 📁 Repository Structure
 
 ```text
 100-days-of-dsa/
+│
 ├── README.md
-└── Day-01/
-    ├── README.md
-    ├── two-sum.js
-    └── contains-duplicate.js
+│
+├── Day-01/
+│   ├── README.md
+│   ├── two-sum.js
+│   └── contains-duplicate.js
+│
+├── Day-02/
+│   ├── README.md
+│   ├── squares-of-sorted-array.js
+│   └── move-zeroes.js
+│
+├── Day-03/
+│   └── ...
+│
+└── Day-100/
+    └── ...
 ```
 
-## Commitment
+Each day's folder will contain:
+- A README explaining the problems, approaches, complexities, and key learnings.
+- JavaScript solution files for the problems.
+- Brute-force and optimized solutions wherever relevant.
 
-Consistency over perfection. Two problems a day, one day at a time.
+## 💡 Learning Approach
+
+For every problem, I'll focus on:
+
+1. Understanding the problem and its constraints.
+2. Identifying edge cases and important observations.
+3. Developing a brute-force solution.
+4. Improving the solution through optimization.
+5. Exploring alternative approaches when useful.
+6. Analyzing time and space complexity.
+7. Understanding the underlying DSA pattern.
+8. Revising key concepts and interview takeaways.
+
+## 🤝 Commitment
+
+Consistency over perfection.
+
+Two problems a day, one day at a time.
+
+The goal isn't just to solve 200 problems. It's to become a better problem solver by understanding the logic, recognizing patterns, and learning how to approach unfamiliar problems.
+
+**Let's make these 100 days count!** 🚀
+
+#100DaysOfDSA #DSA #JavaScript #LeetCode #ProblemSolving
