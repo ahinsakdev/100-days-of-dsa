@@ -4,7 +4,7 @@ A 100-day journey to improve problem-solving skills, master Data Structures and 
 
 **200 Problems. 100 Days. Consistent Growth.**
 
-## 🎯 Goals
+## 🎯 Goalsf
 
 - Solve 2 DSA problems every day.
 - Understand brute-force, optimized, and alternative approaches.
@@ -20,10 +20,11 @@ A 100-day journey to improve problem-solving skills, master Data Structures and 
 |---|---|---|
 | Day 01 | Two Sum, Contains Duplicate | Completed |
 | Day 02 | Squares of a Sorted Array, Move Zeroes | Completed |
-| Day 03–100 | — | Not Started |
+| Day 03 | Best Time to Buy and Sell Stock, Majority Element | Completed |
+| Day 04–100 | — | Not Started |
 
-**Current Progress:** 2 / 100 Days  
-**Problems Covered:** 4 / 200
+**Days Completed:** 3 / 100  
+**Problems Completed:** 6 / 200
 
 ## 🛠️ Tech Stack
 
@@ -71,6 +72,11 @@ Throughout this challenge, I'll practice and strengthen my understanding of:
 │   └── move-zeroes.js
 │
 ├── Day-03/
+│   ├── README.md
+│   ├── best-time-to-buy-and-sell-stock.js
+│   └── majority-element.js
+│
+├── Day-04/
 │   └── ...
 │
 └── Day-100/
@@ -78,9 +84,11 @@ Throughout this challenge, I'll practice and strengthen my understanding of:
 ```
 
 Each day's folder will contain:
+
 - A README explaining the problems, approaches, complexities, and key learnings.
 - JavaScript solution files for the problems.
 - Brute-force and optimized solutions wherever relevant.
+- Test cases to verify the implementations.
 
 ## 💡 Learning Approach
 
