@@ -4,7 +4,7 @@ A 100-day journey to improve problem-solving skills, master Data Structures and 
 
 **200 Problems. 100 Days. Consistent Growth.**
 
-## 🎯 Goalsf
+## 🎯 Goals
 
 - Solve 2 DSA problems every day.
 - Understand brute-force, optimized, and alternative approaches.
@@ -21,10 +21,11 @@ A 100-day journey to improve problem-solving skills, master Data Structures and 
 | Day 01 | Two Sum, Contains Duplicate | Completed |
 | Day 02 | Squares of a Sorted Array, Move Zeroes | Completed |
 | Day 03 | Best Time to Buy and Sell Stock, Majority Element | Completed |
-| Day 04–100 | — | Not Started |
+| Day 04 | Meeting Rooms, Product of Array Except Self | Completed |
+| Day 05–100 | — | Not Started |
 
-**Days Completed:** 3 / 100  
-**Problems Completed:** 6 / 200
+**Days Completed:** 4 / 100  
+**Problems Completed:** 8 / 200
 
 ## 🛠️ Tech Stack
 
@@ -42,8 +43,10 @@ Throughout this challenge, I'll practice and strengthen my understanding of:
 - Two Pointers
 - Sliding Window
 - Prefix Sum
+- Prefix and Suffix Products
 - Binary Search
 - Sorting
+- Intervals
 - Stack and Queue
 - Linked Lists
 - Trees and Binary Search Trees
@@ -77,7 +80,9 @@ Throughout this challenge, I'll practice and strengthen my understanding of:
 │   └── majority-element.js
 │
 ├── Day-04/
-│   └── ...
+│   ├── README.md
+│   ├── meeting-rooms.js
+│   └── product-of-array-except-self.js
 │
 └── Day-100/
     └── ...
