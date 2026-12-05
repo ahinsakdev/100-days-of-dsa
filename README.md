@@ -22,10 +22,11 @@ A 100-day journey to improve problem-solving skills, master Data Structures and 
 | Day 02 | Squares of a Sorted Array, Move Zeroes | Completed |
 | Day 03 | Best Time to Buy and Sell Stock, Majority Element | Completed |
 | Day 04 | Meeting Rooms, Product of Array Except Self | Completed |
-| Day 05–100 | — | Not Started |
+| Day 05 | Container With Most Water, Sort Colors | Completed |
+| Day 06–100 | — | Not Started |
 
-**Days Completed:** 4 / 100  
-**Problems Completed:** 8 / 200
+**Days Completed:** 5 / 100  
+**Problems Completed:** 10 / 200
 
 ## 🛠️ Tech Stack
 
@@ -41,11 +42,14 @@ Throughout this challenge, I'll practice and strengthen my understanding of:
 - Arrays and Strings
 - Hash Maps and Hash Sets
 - Two Pointers
+- Three Pointers
 - Sliding Window
 - Prefix Sum
 - Prefix and Suffix Products
 - Binary Search
 - Sorting
+- Counting Sort
+- Dutch National Flag Algorithm
 - Intervals
 - Stack and Queue
 - Linked Lists
@@ -83,6 +87,11 @@ Throughout this challenge, I'll practice and strengthen my understanding of:
 │   ├── README.md
 │   ├── meeting-rooms.js
 │   └── product-of-array-except-self.js
+│
+├── Day-05/
+│   ├── README.md
+│   ├── container-with-most-water.js
+│   └── sort-colors.js
 │
 └── Day-100/
     └── ...
