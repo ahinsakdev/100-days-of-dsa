@@ -23,10 +23,11 @@ A 100-day journey to improve problem-solving skills, master Data Structures and 
 | Day 03 | Best Time to Buy and Sell Stock, Majority Element | Completed |
 | Day 04 | Meeting Rooms, Product of Array Except Self | Completed |
 | Day 05 | Container With Most Water, Sort Colors | Completed |
-| Day 06–100 | — | Not Started |
+| Day 06 | Gas Station, Rotate Array | Completed |
+| Day 07–100 | — | Not Started |
 
-**Days Completed:** 5 / 100  
-**Problems Completed:** 10 / 200
+**Days Completed:** 6 / 100  
+**Problems Completed:** 12 / 200
 
 ## 🛠️ Tech Stack
 
@@ -58,6 +59,14 @@ Throughout this challenge, I'll practice and strengthen my understanding of:
 - Graphs
 - Backtracking
 - Greedy Algorithms
+- Circular Array Problems
+- Running Sum
+- Candidate Elimination
+- Modular Arithmetic
+- Array Reversal
+- In-place Array Manipulation
+- Cyclic Replacement
+- GCD-based Cycles
 - Dynamic Programming
 - And other important problem-solving patterns.
 
@@ -92,6 +101,11 @@ Throughout this challenge, I'll practice and strengthen my understanding of:
 │   ├── README.md
 │   ├── container-with-most-water.js
 │   └── sort-colors.js
+│
+├── Day-06/
+│   ├── README.md
+│   ├── gas-station.js
+│   └── rotate-array.js
 │
 └── Day-100/
     └── ...
