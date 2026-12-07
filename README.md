@@ -24,10 +24,11 @@ A 100-day journey to improve problem-solving skills, master Data Structures and 
 | Day 04 | Meeting Rooms, Product of Array Except Self | Completed |
 | Day 05 | Container With Most Water, Sort Colors | Completed |
 | Day 06 | Gas Station, Rotate Array | Completed |
-| Day 07–100 | — | Not Started |
+| Day 07 | 3Sum, Insert Interval | Completed |
+| Day 08–100 | — | Not Started |
 
-**Days Completed:** 6 / 100  
-**Problems Completed:** 12 / 200
+**Days Completed:** 7 / 100  
+**Problems Completed:** 14 / 200
 
 ## 🛠️ Tech Stack
 
@@ -106,6 +107,11 @@ Throughout this challenge, I'll practice and strengthen my understanding of:
 │   ├── README.md
 │   ├── gas-station.js
 │   └── rotate-array.js
+│
+├── Day-07/
+│   ├── README.md
+│   ├── 3sum.js
+│   └── insert-interval.js
 │
 └── Day-100/
     └── ...
