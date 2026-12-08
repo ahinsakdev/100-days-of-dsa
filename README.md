@@ -1,3 +1,4 @@
+
 # 100 Days of DSA 🚀
 
 A 100-day journey to improve problem-solving skills, master Data Structures and Algorithms, and prepare for technical interviews.
@@ -25,10 +26,11 @@ A 100-day journey to improve problem-solving skills, master Data Structures and 
 | Day 05 | Container With Most Water, Sort Colors | Completed |
 | Day 06 | Gas Station, Rotate Array | Completed |
 | Day 07 | 3Sum, Insert Interval | Completed |
-| Day 08–100 | — | Not Started |
+| Day 08 | Combination Sum, Merge Intervals | Completed |
+| Day 09–100 | — | Not Started |
 
-**Days Completed:** 7 / 100  
-**Problems Completed:** 14 / 200
+**Days Completed:** 8 / 100  
+**Problems Completed:** 16 / 200
 
 ## 🛠️ Tech Stack
 
@@ -59,6 +61,7 @@ Throughout this challenge, I'll practice and strengthen my understanding of:
 - Heaps and Priority Queues
 - Graphs
 - Backtracking
+- Recursion
 - Greedy Algorithms
 - Circular Array Problems
 - Running Sum
@@ -112,6 +115,11 @@ Throughout this challenge, I'll practice and strengthen my understanding of:
 │   ├── README.md
 │   ├── 3sum.js
 │   └── insert-interval.js
+│
+├── Day-08/
+│   ├── README.md
+│   ├── combination-sum.js
+│   └── merge-intervals.js
 │
 └── Day-100/
     └── ...
