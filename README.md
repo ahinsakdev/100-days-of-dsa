@@ -27,10 +27,11 @@ A 100-day journey to improve problem-solving skills, master Data Structures and 
 | Day 06 | Gas Station, Rotate Array | Completed |
 | Day 07 | 3Sum, Insert Interval | Completed |
 | Day 08 | Combination Sum, Merge Intervals | Completed |
-| Day 09–100 | — | Not Started |
+| Day 09 | Contiguous Array, Subarray Sum Equals K | Completed |
+| Day 10–100 | — | Not Started |
 
-**Days Completed:** 8 / 100  
-**Problems Completed:** 16 / 200
+**Days Completed:** 9 / 100  
+**Problems Completed:** 18 / 200
 
 ## 🛠️ Tech Stack
 
@@ -120,6 +121,11 @@ Throughout this challenge, I'll practice and strengthen my understanding of:
 │   ├── README.md
 │   ├── combination-sum.js
 │   └── merge-intervals.js
+│
+├── Day-09/
+│   ├── README.md
+│   ├── contiguous-array.js
+│   └── subarray-sum-equals-k.js
 │
 └── Day-100/
     └── ...
