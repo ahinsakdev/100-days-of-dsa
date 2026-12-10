@@ -28,10 +28,11 @@ A 100-day journey to improve problem-solving skills, master Data Structures and 
 | Day 07 | 3Sum, Insert Interval | Completed |
 | Day 08 | Combination Sum, Merge Intervals | Completed |
 | Day 09 | Contiguous Array, Subarray Sum Equals K | Completed |
-| Day 10–100 | — | Not Started |
+| Day 10 | Longest Consecutive Sequence, Meeting Rooms II | Completed |
+| Day 11–100 | — | Not Started |
 
-**Days Completed:** 9 / 100  
-**Problems Completed:** 18 / 200
+**Days Completed:** 10 / 100  
+**Problems Completed:** 20 / 200
 
 ## 🛠️ Tech Stack
 
@@ -126,6 +127,11 @@ Throughout this challenge, I'll practice and strengthen my understanding of:
 │   ├── README.md
 │   ├── contiguous-array.js
 │   └── subarray-sum-equals-k.js
+│
+├── Day-10/
+│   ├── README.md
+│   ├── longest-consecutive-sequence.js
+│   └── meeting-rooms-ii.js
 │
 └── Day-100/
     └── ...
