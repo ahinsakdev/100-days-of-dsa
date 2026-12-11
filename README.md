@@ -29,10 +29,11 @@ A 100-day journey to improve problem-solving skills, master Data Structures and 
 | Day 08 | Combination Sum, Merge Intervals | Completed |
 | Day 09 | Contiguous Array, Subarray Sum Equals K | Completed |
 | Day 10 | Longest Consecutive Sequence, Meeting Rooms II | Completed |
-| Day 11–100 | — | Not Started |
+| Day 11 | 3Sum Closest, Non-Overlapping Intervals | Completed |
+| Day 12–100 | — | Not Started |
 
-**Days Completed:** 10 / 100  
-**Problems Completed:** 20 / 200
+**Days Completed:** 11 / 100  
+**Problems Completed:** 22 / 200
 
 ## 🛠️ Tech Stack
 
@@ -132,6 +133,11 @@ Throughout this challenge, I'll practice and strengthen my understanding of:
 │   ├── README.md
 │   ├── longest-consecutive-sequence.js
 │   └── meeting-rooms-ii.js
+│
+├── Day-11/
+│   ├── README.md
+│   ├── 3sum-closest.js
+│   └── non-overlapping-intervals.js
 │
 └── Day-100/
     └── ...
