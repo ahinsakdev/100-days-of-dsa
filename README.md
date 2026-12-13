@@ -31,10 +31,11 @@ A 100-day journey to improve problem-solving skills, master Data Structures and 
 | Day 10 | Longest Consecutive Sequence, Meeting Rooms II | Completed |
 | Day 11 | 3Sum Closest, Non-Overlapping Intervals | Completed |
 | Day 12 | Employee Free Time, Sliding Window Maximum | Completed |
+| Day 13 | Valid Parentheses, Implement Queue Using Stack | Completed |
 | Day 13–100 | — | Not Started |
 
-**Days Completed:** 12 / 100  
-**Problems Completed:** 24 / 200
+**Days Completed:** 13 / 100  
+**Problems Completed:** 26 / 200
 
 ## 🛠️ Tech Stack
 
@@ -144,6 +145,11 @@ Throughout this challenge, I'll practice and strengthen my understanding of:
 │   ├── README.md
 │   ├── employee-free-time.js
 │   └── sliding-window-maximum.js
+│
+├── Day-13/
+│   ├── README.md
+│   ├── valid-parentheses.js
+│   └── implement-queue-using-stacks.js
 │
 └── Day-100/
     └── ...
