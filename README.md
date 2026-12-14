@@ -1,4 +1,3 @@
-
 # 100 Days of DSA 🚀
 
 A 100-day journey to improve problem-solving skills, master Data Structures and Algorithms, and prepare for technical interviews.
@@ -31,11 +30,12 @@ A 100-day journey to improve problem-solving skills, master Data Structures and 
 | Day 10 | Longest Consecutive Sequence, Meeting Rooms II | Completed |
 | Day 11 | 3Sum Closest, Non-Overlapping Intervals | Completed |
 | Day 12 | Employee Free Time, Sliding Window Maximum | Completed |
-| Day 13 | Valid Parentheses, Implement Queue Using Stack | Completed |
-| Day 13–100 | — | Not Started |
+| Day 13 | Valid Parentheses, Implement Queue Using Stacks | Completed |
+| Day 14 | Backspace String Compare, Evaluate Reverse Polish Notation | Completed |
+| Day 15–100 | — | Not Started |
 
-**Days Completed:** 13 / 100  
-**Problems Completed:** 26 / 200
+**Days Completed:** 14 / 100  
+**Problems Completed:** 28 / 200
 
 ## 🛠️ Tech Stack
 
@@ -61,6 +61,8 @@ Throughout this challenge, I'll practice and strengthen my understanding of:
 - Dutch National Flag Algorithm
 - Intervals
 - Stack and Queue
+- Stack Simulation
+- Reverse Polish Notation
 - Linked Lists
 - Trees and Binary Search Trees
 - Heaps and Priority Queues
@@ -150,6 +152,11 @@ Throughout this challenge, I'll practice and strengthen my understanding of:
 │   ├── README.md
 │   ├── valid-parentheses.js
 │   └── implement-queue-using-stacks.js
+│
+├── Day-14/
+│   ├── README.md
+│   ├── backspace-string-compare.js
+│   └── evaluate-reverse-polish-notation.js
 │
 └── Day-100/
     └── ...
