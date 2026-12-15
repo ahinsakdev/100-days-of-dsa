@@ -32,10 +32,11 @@ A 100-day journey to improve problem-solving skills, master Data Structures and 
 | Day 12 | Employee Free Time, Sliding Window Maximum | Completed |
 | Day 13 | Valid Parentheses, Implement Queue Using Stacks | Completed |
 | Day 14 | Backspace String Compare, Evaluate Reverse Polish Notation | Completed |
-| Day 15–100 | — | Not Started |
+| Day 15 | Min Stack, Daily Temperatures | Completed |
+| Day 16–100 | — | Not Started |
 
-**Days Completed:** 14 / 100  
-**Problems Completed:** 28 / 200
+**Days Completed:** 15 / 100  
+**Problems Completed:** 30 / 200
 
 ## 🛠️ Tech Stack
 
@@ -157,6 +158,11 @@ Throughout this challenge, I'll practice and strengthen my understanding of:
 │   ├── README.md
 │   ├── backspace-string-compare.js
 │   └── evaluate-reverse-polish-notation.js
+│
+├── Day-15/
+│   ├── README.md
+│   ├── min-stack.js
+│   └── daily-temperatures.js
 │
 └── Day-100/
     └── ...
