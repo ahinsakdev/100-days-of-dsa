@@ -33,10 +33,11 @@ A 100-day journey to improve problem-solving skills, master Data Structures and 
 | Day 13 | Valid Parentheses, Implement Queue Using Stacks | Completed |
 | Day 14 | Backspace String Compare, Evaluate Reverse Polish Notation | Completed |
 | Day 15 | Min Stack, Daily Temperatures | Completed |
-| Day 16–100 | — | Not Started |
+| Day 16 | Decode String, Asteroid Collision | Completed |
+| Day 17–100 | — | Not Started |
 
-**Days Completed:** 15 / 100  
-**Problems Completed:** 30 / 200
+**Days Completed:** 16 / 100  
+**Problems Completed:** 32 / 200
 
 ## 🛠️ Tech Stack
 
@@ -163,6 +164,11 @@ Throughout this challenge, I'll practice and strengthen my understanding of:
 │   ├── README.md
 │   ├── min-stack.js
 │   └── daily-temperatures.js
+│
+├── Day-16/
+│   ├── README.md
+│   ├── asteroid-collision.js
+│   └── decode-string.js
 │
 └── Day-100/
     └── ...
