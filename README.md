@@ -34,10 +34,11 @@ A 100-day journey to improve problem-solving skills, master Data Structures and 
 | Day 14 | Backspace String Compare, Evaluate Reverse Polish Notation | Completed |
 | Day 15 | Min Stack, Daily Temperatures | Completed |
 | Day 16 | Decode String, Asteroid Collision | Completed |
-| Day 17–100 | — | Not Started |
+| Day 17 | Basic Calculator II, Trapping Rain Water | Completed |
+| Day 18–100 | — | Not Started |
 
-**Days Completed:** 16 / 100  
-**Problems Completed:** 32 / 200
+**Days Completed:** 17 / 100  
+**Problems Completed:** 34 / 200
 
 ## 🛠️ Tech Stack
 
@@ -169,6 +170,11 @@ Throughout this challenge, I'll practice and strengthen my understanding of:
 │   ├── README.md
 │   ├── asteroid-collision.js
 │   └── decode-string.js
+│
+├── Day-17/
+│   ├── README.md
+│   ├── basic-calculator-ii.js
+│   └── trapping-rain-water.js
 │
 └── Day-100/
     └── ...
