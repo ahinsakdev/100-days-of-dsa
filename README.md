@@ -35,10 +35,11 @@ A 100-day journey to improve problem-solving skills, master Data Structures and 
 | Day 15 | Min Stack, Daily Temperatures | Completed |
 | Day 16 | Decode String, Asteroid Collision | Completed |
 | Day 17 | Basic Calculator II, Trapping Rain Water | Completed |
-| Day 18–100 | — | Not Started |
+| Day 17 | Basic Calculator, Largest Rectangle In Histogram | Completed |
+| Day 19–100 | — | Not Started |
 
-**Days Completed:** 17 / 100  
-**Problems Completed:** 34 / 200
+**Days Completed:** 18 / 100  
+**Problems Completed:** 36 / 200
 
 ## 🛠️ Tech Stack
 
@@ -175,6 +176,11 @@ Throughout this challenge, I'll practice and strengthen my understanding of:
 │   ├── README.md
 │   ├── basic-calculator-ii.js
 │   └── trapping-rain-water.js
+│
+├── Day-18/
+│   ├── README.md
+│   ├── basic-calculator.js
+│   └── largest-rectangle-in-histogram.js
 │
 └── Day-100/
     └── ...
