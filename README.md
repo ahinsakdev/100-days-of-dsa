@@ -37,10 +37,11 @@ A 100-day journey to improve problem-solving skills, master Data Structures and 
 | Day 17 | Basic Calculator II, Trapping Rain Water | Completed |
 | Day 18 | Basic Calculator, Largest Rectangle In Histogram | Completed |
 | Day 19 | Basic Calculator, Largest Rectangle In Histogram | Completed |
-| Day 20–100 | — | Not Started |
+| Day 20 | Linked List Cycle, Merge Two Sorted Lists | Completed |
+| Day 21–100 | — | Not Started |
 
-**Days Completed:** 19 / 100  
-**Problems Completed:** 38 / 200
+**Days Completed:** 20 / 100  
+**Problems Completed:** 40 / 200
 
 ## 🛠️ Tech Stack
 
@@ -187,6 +188,11 @@ Throughout this challenge, I'll practice and strengthen my understanding of:
 │   ├── README.md
 │   ├── maximum-frequency-stack.js
 │   └── longest-valid-parentheses.js
+│
+├── Day-20/
+│   ├── README.md
+│   ├── linked-list-cycle.js
+│   └── merge-two-sorted-lists.js
 │
 └── Day-100/
     └── ...
