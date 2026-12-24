@@ -40,10 +40,11 @@ A 100-day journey to improve problem-solving skills, master Data Structures and 
 | Day 20 | Linked List Cycle, Merge Two Sorted Lists | Completed |
 | Day 21 | Middle Of The Linked List, Reversed Linked List | Completed |
 | Day 22 | LRU Cache, Palindrome Linked List | Completed |
-| Day 23–100 | — | Not Started |
+| Day 23 | Remove Nth Node From End of List, Swap Nodes in Pairs | Completed |
+| Day 24–100 | — | Not Started |
 
-**Days Completed:** 22 / 100  
-**Problems Completed:** 44 / 200
+**Days Completed:** 23 / 100  
+**Problems Completed:** 46 / 200
 
 ## 🛠️ Tech Stack
 
@@ -205,6 +206,11 @@ Throughout this challenge, I'll practice and strengthen my understanding of:
 │   ├── README.md
 │   ├── palindrome-linked-list.js
 │   └── lru-cache.js
+│
+├── Day-23/
+│   ├── README.md
+│   ├── remove-nth-node-from-end.js
+│   └── swap-nodes-in-pairs.js
 │
 └── Day-100/
     └── ...
