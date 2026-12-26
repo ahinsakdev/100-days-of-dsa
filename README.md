@@ -41,7 +41,7 @@ A 100-day journey to improve problem-solving skills, master Data Structures and 
 | Day 21 | Middle Of The Linked List, Reversed Linked List | Completed |
 | Day 22 | LRU Cache, Palindrome Linked List | Completed |
 | Day 23 | Remove Nth Node From End of List, Swap Nodes in Pairs | Completed |
-| Day 24 | Odd Even Linked List | Add Two Numbers | Completed |
+| Day 24 | Odd Even Linked List, Add Two Numbers | Completed |
 | Day 25–100 | — | Not Started |
 
 **Days Completed:** 24 / 100  
