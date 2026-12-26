@@ -42,10 +42,11 @@ A 100-day journey to improve problem-solving skills, master Data Structures and 
 | Day 22 | LRU Cache, Palindrome Linked List | Completed |
 | Day 23 | Remove Nth Node From End of List, Swap Nodes in Pairs | Completed |
 | Day 24 | Odd Even Linked List, Add Two Numbers | Completed |
-| Day 25–100 | — | Not Started |
+| Day 25 | Reorder List, Sort List | Completed |
+| Day 26–100 | — | Not Started |
 
-**Days Completed:** 24 / 100  
-**Problems Completed:** 48 / 200
+**Days Completed:** 25 / 100  
+**Problems Completed:** 50 / 200
 
 ## 🛠️ Tech Stack
 
@@ -217,6 +218,11 @@ Throughout this challenge, I'll practice and strengthen my understanding of:
 │   ├── README.md
 │   ├── add-two-numbers.js
 │   └── odd-even-linked-list.js
+│
+├── Day-25/
+│   ├── README.md
+│   ├── reorder-list.js
+│   └── sort-list.js
 │
 └── Day-100/
     └── ...
