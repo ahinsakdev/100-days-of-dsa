@@ -45,10 +45,11 @@ A 100-day journey to improve problem-solving skills, master Data Structures and 
 | Day 25 | Reorder List, Sort List | Completed |
 | Day 26 | Reverse Nodes In K-Group, Rotate List | Completed |
 | Day 27 | Valid Anagram, Valid Palindrome | Completed |
-| Day 28–100 | — | Not Started |
+| Day 28 | Longest Palindrome, Longest Common Prefix | Completed |
+| Day 29–100 | — | Not Started |
 
-**Days Completed:** 27 / 100  
-**Problems Completed:** 54 / 200
+**Days Completed:** 28 / 100  
+**Problems Completed:** 56 / 200
 
 ## 🛠️ Tech Stack
 
@@ -235,6 +236,11 @@ Throughout this challenge, I'll practice and strengthen my understanding of:
 │   ├── README.md
 │   ├── valid-anagram.js
 │   └── valid-palindrome.js
+│
+├── Day-28/
+│   ├── README.md
+│   ├── longest-palindrome.js
+│   └── longest-common-prefix.js
 │
 └── Day-100/
     └── ...
