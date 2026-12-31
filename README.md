@@ -47,10 +47,11 @@ A 100-day journey to improve problem-solving skills, master Data Structures and 
 | Day 27 | Valid Anagram, Valid Palindrome | Completed |
 | Day 28 | Longest Palindrome, Longest Common Prefix | Completed |
 | Day 29 | Longest Substring Without Repeating Characters, String to Integer (atoi) | Completed |
-| Day 30–100 | — | Not Started |
+| Day 30 | Longest Palindromic Substring, Find All Anagrams in a String | Completed |
+| Day 31–100 | — | Not Started |
 
-**Days Completed:** 29 / 100  
-**Problems Completed:** 58 / 200
+**Days Completed:** 30 / 100  
+**Problems Completed:** 60 / 200
 
 ## 🛠️ Tech Stack
 
@@ -247,6 +248,11 @@ Throughout this challenge, I'll practice and strengthen my understanding of:
 │   ├── README.md
 │   ├── longest-substring-without-repeating-characters.js
 │   └── string-to-integer-atoi.js
+│
+├── Day-30/
+│   ├── README.md
+│   ├── longest-palindromic-substring.js
+│   └── find-all-anagrams-in-a-string.js
 │
 └── Day-100/
     └── ...
