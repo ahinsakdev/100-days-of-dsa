@@ -49,10 +49,11 @@ A 100-day journey to improve problem-solving skills, master Data Structures and 
 | Day 29 | Longest Substring Without Repeating Characters, String to Integer (atoi) | Completed |
 | Day 30 | Longest Palindromic Substring, Find All Anagrams in a String | Completed |
 | Day 31 | Group Anagrams, Longest Repeating Character Replacement | Completed |
-| Day 32–100 | — | Not Started |
+| Day 32 | Encode And Decode Strings, Largest Numbers | Completed |
+| Day 33–100 | — | Not Started |
 
-**Days Completed:** 31 / 100  
-**Problems Completed:** 62 / 200
+**Days Completed:** 32 / 100  
+**Problems Completed:** 64 / 200
 
 ## 🛠️ Tech Stack
 
@@ -259,6 +260,11 @@ Throughout this challenge, I'll practice and strengthen my understanding of:
 │   ├── README.md
 │   ├── group-anagrams.js
 │   └── longest-repeating-character-replacement.js
+│
+├── Day-32/
+│   ├── README.md
+│   ├── encode-and-decode-strings.js
+│   └── largest-numbers.js
 │
 └── Day-100/
     └── ...
